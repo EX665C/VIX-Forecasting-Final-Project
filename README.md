@@ -3,7 +3,7 @@
 Charlie Chen, Harry Chen, and Sacha Bidermann  
 NYU Data Bootcamp · Section 001 · Final Group Project
 
-[Read the final report](notebooks/03_Final_Report.ipynb) · [View the presentation](presentation.pdf)
+[Read the final report](notebooks/03_Final_Report.ipynb) · [View the presentation](Presentation.pdf)
 
 ## Can past VIX closes beat a no-change forecast?
 
@@ -41,14 +41,13 @@ The 5 day correlation in our training data was 0.934, which explains why AR(1) w
 | [notebooks/01_EDA.ipynb](notebooks/01_EDA.ipynb) | Data checks, trading dates, VIX history, correlations and five-day moves |
 | [notebooks/02_Modeling.ipynb](notebooks/02_Modeling.ipynb) | Seven forecasting methods, attention bar chart, test scores and biggest miss |
 | [notebooks/03_Final_Report.ipynb](notebooks/03_Final_Report.ipynb) | Research question, methods, results, limitations and next steps |
-| [src/functions.py](src/functions.py) | Shared helpers for loading data, aligning sessions, splitting periods and displaying figures |
-| [presentation.pdf](presentation.pdf) | Eight slides for the question, the model comparison and the largest miss |
+| [Presentation.pdf](Presentation.pdf) | Eight slides for the question, the model comparison and the largest miss |
 
 ## Read/run notebooks
 
 The notebooks has saved tables/figures. Open the report to read the findings without training a model.
 
-Google Colab · [01 EDA](https://colab.research.google.com/github/EX665C/VIX-Forecasting/blob/main/notebooks/01_EDA.ipynb) · [02 Modeling](https://colab.research.google.com/github/EX665C/VIX-Forecasting/blob/main/notebooks/02_Modeling.ipynb) · [03 Final report](https://colab.research.google.com/github/EX665C/VIX-Forecasting/blob/main/notebooks/03_Final_Report.ipynb)
+Google Colab · [01 EDA](https://colab.research.google.com/github/EX665C/VIX-Forecasting-Final-Project/blob/main/notebooks/01_EDA.ipynb) · [02 Modeling](https://colab.research.google.com/github/EX665C/VIX-Forecasting-Final-Project/blob/main/notebooks/02_Modeling.ipynb) · [03 Final report](https://colab.research.google.com/github/EX665C/VIX-Forecasting-Final-Project/blob/main/notebooks/03_Final_Report.ipynb)
 
 We used the same 5,535 trading sessions in both notebooks. Training ends in 2018, validation is in 2019–2021 and testing is in 2022–2025. The modeling notebook downloads the public Chronos checkpoint at first. Another device or software version can have other results.
 
